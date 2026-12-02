@@ -3,7 +3,7 @@
 }
 
 .placeholder-img:hover {
-    background-color: #3a3a3a;
+    filter: brightness(0.93);
     cursor: pointer;
 }
 
@@ -64,4 +64,10 @@
     textarea {
         font-size: 16px !important;
     }
+}
+
+/* Remove drop shadows from drawer and its elements */
+.chakra-drawer__content,
+.chakra-drawer__content * {
+    box-shadow: none !important;
 }
